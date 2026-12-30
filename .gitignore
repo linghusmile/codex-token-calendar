@@ -1,0 +1,12 @@
+# Only publish reviewed source files and the synthetic preview.
+*
+!/.gitignore
+!/README.md
+!/calendar.svg
+!/collector.py
+!/install.sh
+!/interface.py
+!/main.py
+!/test_calendar.py
+!/demo.py
+!/demo.png
